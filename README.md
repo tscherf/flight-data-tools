@@ -127,7 +127,7 @@ When you get new flight data:
 
 | File | Purpose |
 |------|---------|
-| `QUICKSTART.md` | This file - quick reference |
+| `README.md` | This file - quick reference |
 | `README_process_all_flights.md` | Flight processor documentation |
 | `README_tripit_parser.md` | TripIt ICS parser documentation |
 | `README_flighty_converter.md` | Flighty converter documentation |

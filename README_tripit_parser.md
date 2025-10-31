@@ -536,7 +536,7 @@ flights/
 | `README_tripit_parser.md` | This document |
 | `README_process_all_flights.md` | Flight data processor docs |
 | `README_flighty_converter.md` | Flighty converter docs |
-| `QUICKSTART.md` | Quick reference guide |
+| `README.md` | Quick reference guide |
 
 ---
 

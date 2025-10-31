@@ -8,7 +8,7 @@ The `convert_flighty_to_fr24.py` script reads a Flighty export CSV file and conv
 
 ## Installation
 
-Make sure you have the required dependencies installed. See `QUICKSTART.md` for details.
+Make sure you have the required dependencies installed. See `README.md` for details.
 
 
 ## Usage

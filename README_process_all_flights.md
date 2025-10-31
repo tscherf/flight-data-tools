@@ -21,7 +21,7 @@ The result is a single, clean CSV file containing all your flight data without a
 
 ## Requirements
 
-Make sure you have the required dependencies installed. See `QUICKSTART.md` for details.
+Make sure you have the required dependencies installed. See `README.md` for details.
 
 
 ## Usage

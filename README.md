@@ -243,18 +243,6 @@ Your clean flight data is ready: cleaned_flights.csv
 
 ---
 
-## 🚀 Next Steps
-
-1. ✅ **Your data is ready** - Use `cleaned_flights.csv` for analysis, reports, or apps
-2. 📊 **Analyze your flights** - Import into Excel, Google Sheets, or data analysis tools
-3. 🗑️ **Clean up** - Optionally remove old intermediate files:
-   ```bash
-   rm merged_flights.csv deduplicated_flights.csv
-   ```
-4. 📖 **Learn more** - Read `README_process_all_flights.md` for advanced usage
-
----
-
 ## 📞 Quick Reference
 
 | Command | Purpose |
@@ -279,11 +267,4 @@ Your clean flight data is ready: cleaned_flights.csv
 
 This project is licensed under the terms of the GNU General Public License v3.0 (GPL-3.0).  
 See the [LICENSE](./LICENSE) file for the full license text.
-
----
-
-**Need help?** 
-- Main processor: `README_process_all_flights.md`
-- TripIt parser: `README_tripit_parser.md`
-- Flighty converter: `README_flighty_converter.md`
 

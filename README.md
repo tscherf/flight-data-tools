@@ -265,6 +265,6 @@ Your clean flight data is ready: cleaned_flights.csv
 
 ## License
 
-This project is licensed under the terms of the GNU General Public License v3.0 (GPL-3.0).  
+This project is licensed under the MIT License.  
 See the [LICENSE](./LICENSE) file for the full license text.
 

@@ -14,19 +14,29 @@ permissions:
 jobs:
     trivy:
       runs-on: ubuntu-latest
-      steps:
-        - uses: actions/checkout@v4
 
-        # Scan repository
-        - name: Trivy FS Scan
-          uses: aquasecurity/trivy-action@master
+      steps:
+        - name: Checkout code
+          uses: actions/checkout@v4  # Will be updated for Node.js 24
+
+        - name: Run Trivy vulnerability scanner
+          uses: aquasecurity/trivy-action@0.28.0  # Specify version
           with:
             scan-type: 'fs'
             scan-ref: '.'
             format: 'sarif'
             output: 'trivy-results.sarif'
+            severity: 'CRITICAL,HIGH,MEDIUM'
 
-        - name: Upload to GitHub Security
-          uses: github/codeql-action/upload-sarif@v4
+        - name: Upload Trivy results to GitHub Security tab
+          uses: github/codeql-action/upload-sarif@v3
+          if: always()
           with:
             sarif_file: 'trivy-results.sarif'
+
+        - name: Upload results as artifact
+          uses: actions/upload-artifact@v4
+          if: always()
+          with:
+            name: trivy-results
+            path: trivy-results.sarif

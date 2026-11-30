@@ -20,7 +20,7 @@ jobs:
           uses: actions/checkout@v4  # Will be updated for Node.js 24
 
         - name: Run Trivy vulnerability scanner
-          uses: aquasecurity/trivy-action@0.36.0  # Specify version
+          uses: aquasecurity/trivy-action@v0.36.0  # Specify version
           with:
             scan-type: 'fs'
             scan-ref: '.'
